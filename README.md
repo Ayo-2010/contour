@@ -2,6 +2,14 @@
 
 An interactive trail atlas for a fictional corner of the Cascades. Six routes are drawn directly into an SVG topographic map, with live filtering, saved routes, waypoints and a scrubbable elevation profile.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## What is inside
 
 - Hand-built SVG map with contour lines, forest texture, water, labels, spot heights and six colour-coded routes
